@@ -11,7 +11,7 @@ Style guide
 
 </h1>
 
-2. Double Space Paragraphs
+2. Double Spaced Paragraphs
 
 \
 Two lines between paragraphs with a backslash on the second line
