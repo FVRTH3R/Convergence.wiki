@@ -1,0 +1,17 @@
+Style guide 
+
+1. Centered Headings
+ A. Block level element tags (ie h1-4, div) need to be at the start @ pos 0 for each line
+
+<h1>
+
+<center>
+   <b>Convergence</b>
+</center>
+
+</h1>
+
+2. Double Space Paragraphs
+
+\
+Two spaces between paragraphs with a backslash on the second.
