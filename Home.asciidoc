@@ -14,4 +14,4 @@ Style guide
 2. Double Space Paragraphs
 
 \
-Two spaces between paragraphs with a backslash on the second.
+Two lines between paragraphs with a backslash on the second line
